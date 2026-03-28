@@ -1,0 +1,69 @@
+{
+  "project_info": {
+    "project_number": "980503822622",
+    "firebase_url": "https://offlinepage-18697-default-rtdb.firebaseio.com",
+    "project_id": "offlinepage-18697",
+    "storage_bucket": "offlinepage-18697.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:980503822622:android:9dc049a38273787e5d090f",
+        "android_client_info": {
+          "package_name": "com.example.offlineapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "980503822622-qbgsu5j92cpl64mpscn2v4fha83mk3u2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIjztkmFAKdeHekXmzKyGVJPGCCYHqPqU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "980503822622-qbgsu5j92cpl64mpscn2v4fha83mk3u2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:980503822622:android:45d82581e6a78f7d5d090f",
+        "android_client_info": {
+          "package_name": "com.example.offlinepage"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "980503822622-qbgsu5j92cpl64mpscn2v4fha83mk3u2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIjztkmFAKdeHekXmzKyGVJPGCCYHqPqU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "980503822622-qbgsu5j92cpl64mpscn2v4fha83mk3u2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
